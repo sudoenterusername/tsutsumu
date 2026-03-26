@@ -1,0 +1,8 @@
+[project]
+name = "tsutsumu"
+version = "0.1.0"
+description = "basic gui file zipper"
+requires-python = ">=3.14"
+dependencies = [
+    "freesimplegui==5.2.0.post1",
+]
